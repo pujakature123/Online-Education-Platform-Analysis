@@ -1,0 +1,501 @@
+student_id,age,gender,country,device,course_id,course_name,enrollment_date,completed,completion_date,sessions,avg_session_minutes,total_time_minutes,assignments_assigned,assignments_submitted,grade,satisfaction_rating,last_activity_date
+S0069,19,Female,Australia,Mobile,C036,Course 36 - Design,2025-02-27,False,,4,23,92,6,2,,1,2025-11-01
+S0239,21,Female,Australia,Desktop,C014,Course 14 - DS Project,2024-07-24,True,2024-10-18,14,49,686,10,10,89.3,4,2025-10-28
+S0341,42,Female,Germany,Desktop,C038,Course 38 - Finance,2024-11-05,True,2024-11-24,9,12,108,8,7,75.0,3,2025-10-31
+S0246,21,Male,UK,Desktop,C006,Course 6 - Visualization,2024-11-21,True,2025-02-13,10,32,320,3,3,80.0,3,2025-09-10
+S0058,62,Male,Australia,Desktop,C036,Course 36 - Design,2024-06-06,True,2024-07-14,7,43,301,8,7,88.7,4,2025-09-29
+S0263,33,Male,South Africa,Mobile,C037,Course 37 - Marketing,2024-08-21,True,2024-11-28,13,10,130,4,3,84.9,3,2025-11-10
+S0394,17,Female,India,Mobile,C036,Course 36 - Design,2025-12-07,True,2025-12-17,9,29,261,7,5,82.8,2,2025-07-17
+S0438,48,Female,Canada,Desktop,C034,Course 34 - Communication,2024-11-29,True,2025-02-14,5,38,190,7,6,80.9,4,2025-06-26
+S0189,56,Male,Mexico,Desktop,C015,Course 15 - Probability,2025-01-05,True,2025-03-02,8,52,416,6,5,76.6,4,2025-06-08
+S0341,42,Female,Germany,Desktop,C018,Course 18 - Time Series,2024-11-05,True,2024-12-26,8,35,280,8,7,68.8,3,2025-08-28
+S0130,55,Other,Philippines,Mobile,C027,Course 27 - MLOps,2024-08-02,True,2024-10-01,10,44,440,8,6,73.5,2,2025-09-02
+S0223,48,Male,Brazil,Tablet,C024,Course 24 - Kubernetes,2025-01-01,True,2025-02-26,12,18,216,11,11,76.6,3,2025-08-09
+S0171,17,Female,UK,Mobile,C025,Course 25 - APIs,2028-04-05,True,2028-06-08,9,36,324,7,4,74.3,3,2025-07-01
+S0065,19,Male,South Africa,Desktop,C011,Course 11 - Excel,2025-02-28,True,2025-05-27,6,26,156,10,8,84.2,2,2025-09-22
+S0204,39,Female,UK,Mobile,C029,Course 29 - Spark,2024-12-02,True,2025-02-07,5,29,145,3,2,72.0,3,2025-07-26
+S0458,32,Female,USA,Desktop,C009,Course 9 - Cloud,2024-09-30,True,2024-11-03,5,33,165,4,0,70.0,3,2025-10-17
+S0279,64,Female,Philippines,Mobile,C025,Course 25 - APIs,2026-09-07,True,2026-11-23,11,24,264,3,2,83.1,3,2025-11-23
+S0471,47,Other,Brazil,Desktop,C038,Course 38 - Finance,2024-06-07,True,2024-08-17,8,36,288,4,3,69.1,3,2025-09-08
+S0057,23,Female,Mexico,Desktop,C034,Course 34 - Communication,2024-06-21,True,2024-08-21,12,27,324,8,7,75.2,5,2025-06-10
+S0009,38,Male,Canada,Desktop,C024,Course 24 - Kubernetes,2024-12-11,False,,7,47,329,7,7,,4,2025-09-02
+S0140,16,Female,Brazil,Mobile,C010,Course 10 - Business,2025-11-01,True,2026-01-31,9,47,423,4,4,71.0,5,2025-09-27
+S0051,17,Other,Brazil,Desktop,C016,Course 16 - R Programming,2024-11-29,True,2025-04-05,8,57,456,6,6,90.0,5,2025-11-21
+S0220,38,Female,South Africa,Desktop,C029,Course 29 - Spark,2024-10-12,True,2024-12-25,13,32,416,7,7,66.9,3,2025-09-13
+S0044,33,Female,Brazil,Desktop,C014,Course 14 - DS Project,2025-12-18,True,2026-02-17,9,27,243,8,6,96.3,4,2025-07-26
+S0410,28,Female,Philippines,Mobile,C023,Course 23 - Docker,2024-07-20,True,2024-11-03,9,22,198,8,7,68.9,5,2025-10-06
+S0216,64,Male,Brazil,Desktop,C031,Course 31 - Scala,2024-10-17,False,,7,29,203,5,4,,3,2025-08-23
+S0341,42,Female,Germany,Desktop,C014,Course 14 - DS Project,2024-11-05,False,,6,32,192,7,3,,3,2025-09-21
+S0080,30,Female,UK,Mobile,C014,Course 14 - DS Project,2024-07-05,False,,7,14,98,7,4,,3,2025-06-27
+S0092,40,Female,Brazil,Tablet,C030,Course 30 - Hadoop,2025-05-13,True,2025-08-21,8,55,440,7,5,100.0,4,2025-11-16
+S0026,27,Male,India,Desktop,C039,Course 39 - Entrepreneurship,2024-11-11,True,2024-11-26,4,44,176,4,2,73.6,3,2025-10-03
+S0240,37,Male,Germany,Mobile,C006,Course 6 - Visualization,2025-07-13,True,2025-07-24,8,42,336,6,4,84.9,4,2025-09-23
+S0044,33,Female,Brazil,Desktop,C039,Course 39 - Entrepreneurship,2025-12-18,True,2025-12-18,19,28,532,5,5,75.1,4,2025-07-19
+S0256,35,Male,Brazil,Desktop,C027,Course 27 - MLOps,2024-06-20,False,,3,59,177,8,6,,1,2025-09-05
+S0209,54,Female,India,Desktop,C001,Course 1 - Python,2024-06-26,True,2024-07-13,5,50,250,11,5,79.1,4,2025-08-05
+S0423,43,Male,USA,Tablet,C021,Course 21 - Computer Vision,2024-11-09,True,2024-12-07,8,36,288,11,9,72.0,4,2025-11-06
+S0447,47,Female,Germany,Desktop,C011,Course 11 - Excel,2025-06-26,False,,5,31,155,9,5,,3,2025-11-19
+S0085,36,Male,USA,Mobile,C038,Course 38 - Finance,2024-06-13,True,2024-07-29,11,36,396,3,2,73.8,4,2025-11-18
+S0478,54,Male,South Africa,Mobile,C008,Course 8 - NLP,2024-07-02,True,2024-09-30,8,35,280,9,7,78.7,4,2025-11-01
+S0280,17,Female,India,Tablet,C012,Course 12 - AI Ethics,2024-12-25,True,2025-02-22,9,34,306,10,6,88.8,4,2025-09-23
+S0086,31,Female,Australia,Desktop,C007,Course 7 - Deep Learning,2026-10-15,True,2026-12-24,4,20,80,10,7,81.5,3,2025-10-10
+S0128,50,Female,India,Mobile,C034,Course 34 - Communication,2025-04-22,False,,7,46,322,9,5,,2,2025-10-03
+S0262,54,Male,Australia,Mobile,C035,Course 35 - Product,2024-08-13,True,2024-10-15,10,37,370,9,8,92.1,4,2025-10-01
+S0085,36,Male,USA,Mobile,C011,Course 11 - Excel,2024-06-13,True,2024-07-10,6,36,216,10,8,96.9,3,2025-10-03
+S0060,29,Female,UK,Tablet,C030,Course 30 - Hadoop,2025-05-03,True,2025-08-05,7,20,140,10,4,82.2,4,2025-06-30
+S0387,47,Male,India,Mobile,C023,Course 23 - Docker,2025-11-19,False,,7,55,385,7,3,,3,2025-10-31
+S0003,30,Male,USA,Desktop,C004,Course 4 - Statistics,2024-10-15,True,2024-12-31,14,22,308,11,11,93.3,5,2025-10-05
+S0194,42,Female,Mexico,Mobile,C012,Course 12 - AI Ethics,2025-07-16,True,2025-08-15,15,53,795,7,6,86.6,5,2025-08-18
+S0367,44,Male,Mexico,Mobile,C016,Course 16 - R Programming,2024-08-23,True,2024-11-11,8,44,352,9,8,81.5,4,2025-11-03
+S0234,32,Female,Philippines,Desktop,C011,Course 11 - Excel,2026-05-10,True,2026-06-20,8,33,264,9,8,77.0,4,2025-09-21
+S0470,49,Male,Brazil,Mobile,C009,Course 9 - Cloud,2025-07-16,True,2025-09-16,8,10,80,9,5,81.8,3,2025-10-27
+S0496,20,Male,South Africa,Mobile,C004,Course 4 - Statistics,2024-07-24,True,2024-10-23,8,45,360,9,8,81.2,3,2025-10-31
+S0326,23,Male,Germany,Mobile,C010,Course 10 - Business,2024-08-16,True,2024-09-22,11,36,396,6,4,79.9,3,2025-08-29
+S0370,46,Female,India,Desktop,C018,Course 18 - Time Series,2024-07-29,True,2024-11-27,6,26,156,11,9,75.4,4,2025-07-07
+S0115,54,Male,India,Tablet,C021,Course 21 - Computer Vision,2025-05-20,True,2025-09-11,7,50,350,9,5,45.6,4,2025-07-20
+S0025,48,Female,UK,Mobile,C030,Course 30 - Hadoop,2025-05-03,True,2025-08-05,6,19,114,4,2,70.4,3,2025-08-15
+S0252,34,Female,Brazil,Mobile,C029,Course 29 - Spark,2024-07-09,True,2024-09-13,9,22,198,11,9,83.2,4,2025-11-23
+S0430,37,Female,Germany,Desktop,C029,Course 29 - Spark,2024-06-21,True,2024-11-18,7,52,364,8,7,79.4,5,2025-08-04
+S0344,36,Female,Mexico,Mobile,C025,Course 25 - APIs,2024-11-22,True,2025-03-01,11,21,231,9,9,81.2,4,2025-06-28
+S0036,62,Male,Brazil,Tablet,C030,Course 30 - Hadoop,2024-10-24,True,2025-02-17,4,10,40,8,7,88.9,4,2025-09-09
+S0129,59,Male,Australia,Tablet,C016,Course 16 - R Programming,2025-08-02,True,2025-11-18,11,10,110,9,7,74.4,4,2025-09-02
+S0062,51,Female,South Africa,Desktop,C004,Course 4 - Statistics,2024-08-29,False,,4,38,152,3,3,,4,2025-09-10
+S0261,55,Male,UK,Mobile,C026,Course 26 - DevOps,2026-01-15,True,2026-02-08,9,50,450,4,4,91.6,4,2025-10-25
+S0269,65,Female,USA,Desktop,C038,Course 38 - Finance,2024-06-11,True,2024-07-25,12,40,480,10,10,82.2,4,2025-08-23
+S0330,48,Male,India,Mobile,C023,Course 23 - Docker,2024-12-03,True,2025-03-12,8,30,240,11,8,62.0,4,2025-07-03
+S0468,16,Female,UK,Desktop,C003,Course 3 - Machine Learning,2026-01-28,True,2026-04-04,6,33,198,8,5,78.2,4,2025-11-01
+S0264,55,Male,Philippines,Mobile,C011,Course 11 - Excel,2025-05-25,True,2025-07-03,7,35,245,6,5,92.4,4,2025-08-20
+S0412,51,Female,UK,Mobile,C009,Course 9 - Cloud,2025-08-14,False,,5,36,180,3,2,,1,2025-11-23
+S0184,54,Female,UK,Tablet,C020,Course 20 - Classification,2024-06-27,True,2024-07-13,9,48,432,10,8,72.7,3,2025-11-08
+S0447,47,Female,Germany,Desktop,C033,Course 33 - Leadership,2025-06-26,True,2025-07-11,7,43,301,5,3,83.4,5,2025-10-23
+S0490,43,Male,India,Desktop,C014,Course 14 - DS Project,2024-06-15,True,2024-09-12,11,50,550,6,6,70.4,4,2025-09-19
+S0053,43,Male,South Africa,Desktop,C029,Course 29 - Spark,2024-06-13,True,2024-10-23,9,63,567,7,7,77.6,2,2025-11-19
+S0265,16,Male,Brazil,Desktop,C010,Course 10 - Business,2024-10-30,True,2025-01-03,6,18,108,10,8,72.6,4,2025-09-23
+S0040,22,Male,Philippines,Desktop,C006,Course 6 - Visualization,2026-01-04,True,2026-01-24,7,13,91,5,3,75.6,3,2025-11-04
+S0487,37,Male,USA,Desktop,C036,Course 36 - Design,2024-08-30,True,2024-10-16,9,37,333,10,10,81.3,3,2025-09-15
+S0193,23,Other,Mexico,Mobile,C010,Course 10 - Business,2025-03-12,True,2025-04-11,8,58,464,9,6,83.1,3,2025-11-07
+S0032,57,Male,UK,Mobile,C003,Course 3 - Machine Learning,2026-07-20,False,,4,21,84,6,4,,1,2025-11-23
+S0180,45,Male,USA,Desktop,C025,Course 25 - APIs,2024-06-03,True,2024-08-06,11,54,594,11,10,75.5,3,2025-11-16
+S0499,41,Female,Australia,Desktop,C024,Course 24 - Kubernetes,2025-07-03,True,2025-08-20,9,40,360,7,7,89.7,4,2025-10-11
+S0007,54,Female,Mexico,Tablet,C029,Course 29 - Spark,2025-05-26,True,2025-06-01,10,44,440,11,10,70.9,3,2025-08-20
+S0338,53,Male,Germany,Desktop,C037,Course 37 - Marketing,2025-06-07,False,,6,63,378,4,3,,3,2025-10-14
+S0071,33,Male,Australia,Desktop,C019,Course 19 - Regression,2024-08-18,True,2024-10-22,13,52,676,8,8,82.3,4,2025-10-11
+S0379,40,Male,South Africa,Desktop,C004,Course 4 - Statistics,2025-07-14,True,2025-11-16,7,44,308,7,4,53.1,5,2025-08-10
+S0366,39,Other,UK,Desktop,C004,Course 4 - Statistics,2026-01-15,True,2026-02-04,9,35,315,7,7,95.5,3,2025-08-25
+S0165,51,Female,Australia,Desktop,C039,Course 39 - Entrepreneurship,2026-08-04,True,2026-10-07,7,28,196,3,3,78.9,4,2025-10-18
+S0378,33,Other,Germany,Desktop,C013,Course 13 - Algorithms,2025-11-20,True,2025-12-12,11,10,110,4,4,72.3,3,2025-10-01
+S0244,48,Male,Brazil,Mobile,C025,Course 25 - APIs,2024-06-24,True,2024-07-06,9,45,405,7,6,76.9,4,2025-09-30
+S0123,48,Female,Philippines,Desktop,C036,Course 36 - Design,2027-04-13,False,,6,17,102,6,5,,2,2025-11-01
+S0205,56,Female,India,Desktop,C009,Course 9 - Cloud,2024-10-26,True,2025-04-08,6,36,216,5,4,99.7,5,2025-04-23
+S0465,24,Male,India,Desktop,C025,Course 25 - APIs,2024-08-24,True,2025-01-03,11,25,275,5,5,97.3,3,2025-09-20
+S0411,22,Male,Mexico,Mobile,C016,Course 16 - R Programming,2025-04-10,True,2025-05-30,10,37,370,4,4,92.2,3,2025-06-29
+S0459,34,Female,Germany,Tablet,C022,Course 22 - Reinforcement,2026-12-30,True,2027-01-04,5,47,235,11,7,61.9,4,2025-09-03
+S0033,43,Male,Canada,Desktop,C018,Course 18 - Time Series,2025-06-24,True,2025-09-05,10,32,320,9,9,92.9,3,2025-07-22
+S0337,53,Male,South Africa,Desktop,C014,Course 14 - DS Project,2027-04-18,True,2027-07-17,14,30,420,11,11,75.9,3,2025-10-26
+S0152,47,Female,Philippines,Desktop,C002,Course 2 - Data Science,2024-07-30,True,2024-09-07,10,50,500,9,9,81.3,2,2025-09-09
+S0045,19,Female,Brazil,Mobile,C039,Course 39 - Entrepreneurship,2025-02-11,True,2025-03-18,7,32,224,3,3,81.1,4,2025-09-12
+S0213,52,Female,USA,Mobile,C013,Course 13 - Algorithms,2028-10-21,True,2029-01-15,8,38,304,10,8,100.0,4,2025-11-15
+S0104,59,Male,South Africa,Mobile,C014,Course 14 - DS Project,2024-08-10,True,2024-09-20,14,67,938,6,6,83.7,3,2025-11-02
+S0208,27,Female,Germany,Desktop,C030,Course 30 - Hadoop,2024-10-23,True,2025-01-19,19,10,190,10,10,82.5,3,2025-10-20
+S0332,27,Female,Philippines,Desktop,C021,Course 21 - Computer Vision,2025-11-10,True,2026-01-05,9,37,333,6,5,79.5,5,2025-09-23
+S0497,27,Female,Mexico,Mobile,C008,Course 8 - NLP,2024-06-23,True,2024-11-12,10,34,340,5,4,83.6,4,2025-10-07
+S0020,59,Female,USA,Desktop,C011,Course 11 - Excel,2025-09-11,True,2025-11-02,14,71,994,5,4,77.6,3,2025-11-12
+S0289,50,Male,South Africa,Mobile,C014,Course 14 - DS Project,2024-07-28,True,2024-09-29,11,61,671,9,8,84.4,5,2025-09-26
+S0104,59,Male,South Africa,Mobile,C004,Course 4 - Statistics,2024-08-10,True,2024-12-14,7,39,273,6,4,74.3,4,2025-09-13
+S0163,58,Male,UK,Desktop,C004,Course 4 - Statistics,2025-05-11,True,2025-06-12,3,40,120,4,2,70.8,4,2025-11-22
+S0278,63,Male,UK,Tablet,C032,Course 32 - Git,2025-03-02,True,2025-05-07,10,55,550,10,9,100.0,5,2025-11-20
+S0066,17,Female,South Africa,Desktop,C005,Course 5 - SQL,2024-07-24,True,2024-08-10,6,42,252,10,9,78.3,2,2025-08-12
+S0372,48,Female,Mexico,Mobile,C012,Course 12 - AI Ethics,2025-12-16,True,2026-01-31,5,17,85,6,3,92.7,4,2025-10-02
+S0124,63,Female,India,Mobile,C029,Course 29 - Spark,2026-04-26,True,2026-06-08,8,50,400,3,2,64.2,4,2025-10-24
+S0061,32,Male,USA,Mobile,C015,Course 15 - Probability,2024-09-19,True,2024-11-05,8,22,176,9,5,76.4,2,2025-08-21
+S0401,63,Male,USA,Desktop,C030,Course 30 - Hadoop,2025-04-08,True,2025-04-08,8,29,232,7,6,78.6,3,2025-09-17
+S0057,23,Female,Mexico,Desktop,C027,Course 27 - MLOps,2024-06-21,True,2024-06-25,8,39,312,9,7,90.0,4,2025-10-21
+S0364,56,Male,Mexico,Desktop,C039,Course 39 - Entrepreneurship,2024-09-06,True,2024-09-09,3,30,90,9,5,88.7,3,2025-08-28
+S0441,59,Female,India,Desktop,C020,Course 20 - Classification,2024-06-11,True,2024-09-13,10,22,220,7,7,74.6,3,2025-07-19
+S0362,21,Male,Australia,Mobile,C026,Course 26 - DevOps,2025-03-27,True,2025-06-09,9,10,90,5,5,77.4,4,2025-10-26
+S0297,39,Female,USA,Mobile,C039,Course 39 - Entrepreneurship,2024-08-05,True,2024-09-07,7,30,210,7,4,88.7,4,2025-06-23
+S0048,65,Male,South Africa,Mobile,C029,Course 29 - Spark,2024-12-02,True,2025-02-06,7,26,182,5,4,70.4,3,2025-11-23
+S0107,26,Other,South Africa,Tablet,C035,Course 35 - Product,2025-11-29,True,2026-01-07,7,21,147,7,3,48.4,3,2025-10-23
+S0147,30,Male,South Africa,Tablet,C008,Course 8 - NLP,2025-04-23,True,2025-08-06,4,17,68,6,2,86.1,4,2025-09-21
+S0257,47,Female,USA,Mobile,C012,Course 12 - AI Ethics,2024-06-17,False,,3,41,123,8,1,,4,2025-11-11
+S0194,42,Female,Mexico,Mobile,C031,Course 31 - Scala,2025-07-16,False,,2,12,24,6,2,,1,2025-07-28
+S0475,60,Female,Germany,Mobile,C034,Course 34 - Communication,2025-08-19,True,2025-09-20,10,64,640,10,8,73.9,4,2025-09-02
+S0105,23,Female,USA,Mobile,C026,Course 26 - DevOps,2024-07-05,True,2024-08-09,9,27,243,7,6,80.5,4,2025-10-14
+S0164,44,Female,Philippines,Desktop,C014,Course 14 - DS Project,2024-07-29,True,2024-10-13,9,11,99,8,7,85.0,5,2025-10-30
+S0176,43,Male,Germany,Mobile,C001,Course 1 - Python,2025-01-13,True,2025-04-18,7,39,273,6,4,86.9,4,2025-09-22
+S0335,61,Male,Philippines,Mobile,C034,Course 34 - Communication,2024-08-10,False,,6,15,90,11,7,,4,2025-09-30
+S0137,62,Male,Mexico,Mobile,C027,Course 27 - MLOps,2024-08-30,True,2024-12-23,9,29,261,7,6,82.5,4,2025-11-21
+S0465,24,Male,India,Desktop,C023,Course 23 - Docker,2024-08-24,True,2024-10-30,13,45,585,8,6,71.7,4,2025-11-22
+S0484,41,Male,Mexico,Mobile,C038,Course 38 - Finance,2024-11-08,False,,4,14,56,9,6,,2,2025-11-16
+S0257,47,Female,USA,Mobile,C024,Course 24 - Kubernetes,2024-06-17,True,2024-10-12,8,42,336,9,6,82.5,5,2025-08-31
+S0025,48,Female,UK,Mobile,C031,Course 31 - Scala,2025-05-03,False,,5,23,115,10,5,,4,2025-10-15
+S0116,56,Female,Mexico,Mobile,C037,Course 37 - Marketing,2024-11-04,True,2025-01-22,9,39,351,7,5,85.0,4,2025-11-03
+S0135,50,Female,USA,Mobile,C028,Course 28 - Model Deployment,2025-01-12,True,2025-03-18,5,47,235,9,5,95.8,3,2025-10-17
+S0203,47,Male,UK,Desktop,C030,Course 30 - Hadoop,2025-06-26,False,,5,17,85,7,6,,3,2025-07-15
+S0225,34,Male,Germany,Tablet,C023,Course 23 - Docker,2024-07-23,True,2024-10-30,11,21,231,8,7,56.7,3,2025-08-02
+S0375,38,Male,Australia,Tablet,C001,Course 1 - Python,2024-10-26,True,2025-01-01,4,40,160,10,6,68.5,4,2025-09-05
+S0137,62,Male,Mexico,Mobile,C016,Course 16 - R Programming,2024-08-30,True,2024-09-26,8,37,296,11,8,74.8,4,2025-09-23
+S0250,35,Male,India,Mobile,C004,Course 4 - Statistics,2024-07-16,True,2024-08-10,8,49,392,9,7,75.9,3,2025-10-25
+S0330,48,Male,India,Mobile,C011,Course 11 - Excel,2024-12-03,True,2025-03-03,8,55,440,9,6,81.0,3,2025-09-07
+S0284,20,Female,Brazil,Mobile,C009,Course 9 - Cloud,2024-08-17,True,2024-10-20,5,31,155,7,5,75.3,5,2025-11-05
+S0376,48,Female,India,Desktop,C005,Course 5 - SQL,2025-01-27,True,2025-04-09,3,40,120,3,0,67.4,3,2025-08-31
+S0211,18,Female,Australia,Desktop,C023,Course 23 - Docker,2025-01-16,True,2025-02-25,12,29,348,8,7,81.0,5,2025-07-28
+S0161,60,Female,Australia,Mobile,C010,Course 10 - Business,2025-05-26,True,2025-07-08,9,30,270,5,3,81.3,2,2025-08-13
+S0468,16,Female,UK,Desktop,C030,Course 30 - Hadoop,2026-01-28,True,2026-01-29,8,16,128,9,8,60.5,4,2025-09-29
+S0313,33,Female,Australia,Mobile,C013,Course 13 - Algorithms,2025-09-20,True,2025-10-17,11,13,143,8,7,78.0,3,2025-09-29
+S0292,31,Female,Mexico,Mobile,C027,Course 27 - MLOps,2026-11-13,True,2027-01-15,8,50,400,9,6,74.8,4,2025-11-03
+S0235,53,Female,Brazil,Desktop,C033,Course 33 - Leadership,2024-08-17,True,2024-09-02,8,56,448,8,7,94.0,3,2025-09-02
+S0181,26,Female,Philippines,Mobile,C017,Course 17 - Big Data,2025-01-30,False,,5,41,205,6,3,,3,2025-11-11
+S0277,41,Male,Brazil,Mobile,C022,Course 22 - Reinforcement,2024-06-08,False,,9,24,216,3,2,,1,2025-09-21
+S0082,29,Female,Canada,Mobile,C034,Course 34 - Communication,2025-06-10,True,2025-06-11,8,34,272,10,8,73.0,2,2025-11-24
+S0090,39,Male,UK,Desktop,C029,Course 29 - Spark,2025-01-19,False,,7,24,168,9,7,,3,2025-11-13
+S0166,28,Male,South Africa,Desktop,C018,Course 18 - Time Series,2024-09-25,False,,7,57,399,4,4,,3,2025-11-14
+S0169,37,Female,Brazil,Mobile,C023,Course 23 - Docker,2024-09-02,True,2025-02-07,10,29,290,10,6,70.0,3,2025-10-16
+S0008,34,Male,USA,Desktop,C037,Course 37 - Marketing,2024-07-09,True,2024-11-04,8,28,224,6,4,61.1,4,2025-09-19
+S0229,47,Female,India,Desktop,C010,Course 10 - Business,2024-06-09,True,2024-07-22,10,45,450,10,9,82.3,5,2025-10-25
+S0377,18,Female,South Africa,Desktop,C028,Course 28 - Model Deployment,2024-06-24,True,2024-11-14,9,10,90,5,4,99.2,5,2025-11-13
+S0399,24,Male,UK,Desktop,C040,Course 40 - Cybersecurity,2025-08-04,True,2025-11-20,11,19,209,7,6,82.0,4,2025-11-01
+S0351,63,Male,India,Mobile,C026,Course 26 - DevOps,2024-07-29,False,,7,49,343,3,2,,4,2025-08-23
+S0395,41,Male,South Africa,Mobile,C036,Course 36 - Design,2024-06-23,True,2024-09-16,13,37,481,6,5,65.1,4,2025-06-26
+S0466,27,Female,Canada,Mobile,C036,Course 36 - Design,2025-10-04,False,,3,42,126,5,2,,4,2025-11-12
+S0406,50,Female,Canada,Desktop,C026,Course 26 - DevOps,2024-09-21,True,2024-09-25,11,43,473,9,9,68.0,5,2025-10-12
+S0111,50,Female,UK,Mobile,C027,Course 27 - MLOps,2025-10-09,False,,5,50,250,6,2,,4,2025-03-14
+S0162,30,Female,Canada,Desktop,C029,Course 29 - Spark,2024-06-11,False,,8,49,392,7,6,,4,2025-09-06
+S0035,30,Male,South Africa,Mobile,C027,Course 27 - MLOps,2025-03-21,True,2025-06-03,8,29,232,8,5,61.5,4,2025-10-05
+S0034,31,Female,USA,Mobile,C005,Course 5 - SQL,2024-09-05,True,2025-01-02,5,57,285,8,3,55.8,4,2025-11-20
+S0058,62,Male,Australia,Desktop,C018,Course 18 - Time Series,2024-06-06,True,2024-07-22,7,21,147,4,2,93.7,5,2025-08-30
+S0405,41,Male,Philippines,Mobile,C013,Course 13 - Algorithms,2024-11-03,True,2024-12-23,11,19,209,5,5,81.1,2,2025-11-05
+S0436,58,Male,Australia,Mobile,C020,Course 20 - Classification,2025-02-15,True,2025-03-02,6,48,288,9,2,76.1,3,2025-09-14
+S0054,62,Female,Brazil,Mobile,C031,Course 31 - Scala,2024-06-25,True,2024-07-18,6,37,222,5,3,71.3,3,2025-07-30
+S0010,26,Female,Germany,Desktop,C022,Course 22 - Reinforcement,2024-08-02,True,2024-10-25,12,37,444,6,6,77.9,4,2025-10-25
+S0156,19,Male,Philippines,Mobile,C024,Course 24 - Kubernetes,2024-07-25,True,2024-10-10,8,46,368,6,3,79.9,4,2025-09-25
+S0282,63,Male,India,Mobile,C025,Course 25 - APIs,2024-06-16,True,2024-10-08,9,52,468,5,4,72.3,4,2025-06-20
+S0336,45,Other,UK,Desktop,C016,Course 16 - R Programming,2024-10-31,False,,3,62,186,4,3,,4,2025-10-15
+S0200,39,Male,Philippines,Mobile,C029,Course 29 - Spark,2024-09-12,True,2024-11-01,11,30,330,5,4,76.2,3,2025-08-31
+S0281,16,Male,Brazil,Mobile,C006,Course 6 - Visualization,2026-04-24,True,2026-05-15,13,10,130,7,7,88.5,4,2025-09-02
+S0458,32,Female,USA,Desktop,C033,Course 33 - Leadership,2024-09-30,False,,8,31,248,5,4,,4,2025-11-14
+S0454,65,Female,Canada,Mobile,C022,Course 22 - Reinforcement,2024-10-29,True,2025-01-03,7,57,399,7,4,80.9,4,2025-09-15
+S0067,21,Male,Canada,Mobile,C002,Course 2 - Data Science,2024-07-20,True,2024-08-26,10,20,200,6,4,81.5,1,2025-05-12
+S0453,28,Female,India,Mobile,C026,Course 26 - DevOps,2024-07-02,True,2024-10-22,7,49,343,8,6,74.1,5,2025-09-12
+S0485,31,Female,Australia,Desktop,C007,Course 7 - Deep Learning,2024-08-31,False,,8,10,80,11,10,,1,2025-09-04
+S0308,50,Female,USA,Desktop,C008,Course 8 - NLP,2024-06-24,True,2024-08-16,3,20,60,6,2,63.5,3,2025-07-19
+S0063,65,Female,India,Desktop,C040,Course 40 - Cybersecurity,2024-09-18,False,,5,26,130,11,8,,2,2025-07-02
+S0019,39,Female,UK,Mobile,C036,Course 36 - Design,2024-11-01,True,2025-02-05,6,35,210,3,3,79.2,4,2025-07-06
+S0355,64,Male,UK,Mobile,C007,Course 7 - Deep Learning,2025-01-04,True,2025-02-16,6,41,246,9,6,56.2,3,2025-10-30
+S0259,56,Male,UK,Desktop,C013,Course 13 - Algorithms,2024-08-17,True,2024-10-04,12,34,408,10,9,72.5,4,2025-10-09
+S0283,27,Male,UK,Desktop,C028,Course 28 - Model Deployment,2024-10-16,False,,6,22,132,8,5,,3,2025-09-15
+S0378,33,Other,Germany,Desktop,C018,Course 18 - Time Series,2025-11-20,True,2026-01-21,8,31,248,7,6,72.7,3,2025-08-02
+S0178,59,Female,Australia,Tablet,C031,Course 31 - Scala,2024-10-14,True,2024-12-04,3,45,135,9,6,74.4,4,2025-11-08
+S0215,32,Female,Mexico,Desktop,C035,Course 35 - Product,2025-02-15,True,2025-05-07,8,27,216,6,4,81.7,2,2025-10-14
+S0289,50,Male,South Africa,Mobile,C019,Course 19 - Regression,2024-07-28,False,,4,64,256,7,5,,3,2025-10-18
+S0109,23,Male,USA,Desktop,C025,Course 25 - APIs,2024-08-26,True,2024-11-03,10,48,480,11,10,79.5,4,2025-09-16
+S0446,60,Female,Philippines,Desktop,C036,Course 36 - Design,2025-06-01,True,2025-08-02,8,10,80,6,6,70.5,3,2025-09-21
+S0251,51,Male,Canada,Mobile,C001,Course 1 - Python,2025-01-24,True,2025-04-08,4,25,100,4,2,76.2,3,2025-11-19
+S0322,29,Other,Canada,Mobile,C005,Course 5 - SQL,2024-11-03,True,2024-11-18,7,56,392,9,4,67.5,2,2025-10-20
+S0160,54,Other,UK,Mobile,C005,Course 5 - SQL,2024-06-04,True,2024-07-09,6,26,156,5,3,72.1,1,2025-10-17
+S0009,38,Male,Canada,Desktop,C018,Course 18 - Time Series,2024-12-11,True,2025-02-26,10,66,660,8,8,67.0,5,2025-10-31
+S0408,40,Female,Brazil,Desktop,C002,Course 2 - Data Science,2025-08-17,True,2025-12-16,6,21,126,11,8,87.4,5,2025-09-11
+S0318,51,Male,South Africa,Tablet,C039,Course 39 - Entrepreneurship,2024-12-17,True,2025-02-03,10,66,660,5,4,83.5,4,2025-10-22
+S0274,50,Male,USA,Mobile,C036,Course 36 - Design,2024-10-13,True,2024-11-05,7,31,217,10,8,83.0,4,2025-09-22
+S0488,44,Male,Philippines,Desktop,C029,Course 29 - Spark,2024-08-31,True,2024-10-22,6,32,192,7,5,66.5,4,2025-11-02
+S0228,41,Male,Mexico,Desktop,C036,Course 36 - Design,2024-06-09,True,2024-07-13,6,29,174,11,6,96.1,5,2025-11-16
+S0067,21,Male,Canada,Mobile,C001,Course 1 - Python,2024-07-20,True,2024-10-04,6,24,144,8,5,62.9,4,2025-09-26
+S0228,41,Male,Mexico,Desktop,C020,Course 20 - Classification,2024-06-09,True,2024-07-24,13,48,624,5,4,77.3,3,2025-10-03
+S0217,17,Male,USA,Mobile,C027,Course 27 - MLOps,2025-02-10,True,2025-04-10,6,60,360,6,6,79.8,4,2025-06-21
+S0155,47,Male,Australia,Mobile,C012,Course 12 - AI Ethics,2025-01-28,True,2025-05-04,8,10,80,8,6,72.3,2,2025-07-14
+S0150,57,Female,Australia,Mobile,C029,Course 29 - Spark,2024-10-09,True,2025-01-29,7,11,77,4,3,86.2,4,2025-10-12
+S0467,16,Female,USA,Desktop,C031,Course 31 - Scala,2024-08-28,True,2024-11-02,11,27,297,8,8,87.6,3,2025-07-21
+S0074,49,Female,Brazil,Desktop,C015,Course 15 - Probability,2026-10-10,True,2026-10-30,5,68,340,3,1,67.8,2,2025-09-26
+S0328,18,Male,UK,Desktop,C024,Course 24 - Kubernetes,2024-09-11,True,2024-10-04,12,39,468,7,7,79.5,4,2025-11-03
+S0170,43,Female,South Africa,Mobile,C034,Course 34 - Communication,2025-11-08,False,,6,29,174,6,5,,1,2025-10-09
+S0456,45,Female,Canada,Mobile,C035,Course 35 - Product,2025-10-15,True,2025-12-21,11,25,275,5,5,81.7,3,2025-11-14
+S0024,36,Female,USA,Mobile,C018,Course 18 - Time Series,2024-09-09,False,,1,32,32,4,3,,1,2025-11-11
+S0143,29,Male,Germany,Desktop,C012,Course 12 - AI Ethics,2024-07-16,True,2024-09-22,8,10,80,4,3,79.3,3,2025-09-18
+S0402,54,Male,Mexico,Desktop,C013,Course 13 - Algorithms,2024-09-05,True,2025-01-04,10,42,420,5,5,74.4,4,2025-08-17
+S0138,29,Female,Germany,Desktop,C007,Course 7 - Deep Learning,2024-12-28,True,2025-05-04,9,35,315,10,9,81.4,3,2025-09-05
+S0201,30,Female,Mexico,Desktop,C039,Course 39 - Entrepreneurship,2025-06-22,True,2025-09-22,7,26,182,5,5,78.2,3,2025-10-10
+S0121,27,Male,Canada,Desktop,C018,Course 18 - Time Series,2024-07-21,True,2024-08-29,12,15,180,7,7,89.4,4,2025-11-13
+S0059,50,Female,UK,Mobile,C019,Course 19 - Regression,2026-07-26,True,2026-09-11,8,38,304,11,9,69.2,3,2025-11-22
+S0276,31,Female,India,Desktop,C035,Course 35 - Product,2025-12-30,True,2026-03-26,12,54,648,9,8,65.5,3,2025-08-11
+S0073,59,Female,India,Desktop,C020,Course 20 - Classification,2024-06-24,True,2024-07-03,9,42,378,9,8,95.8,4,2025-11-11
+S0285,52,Female,Canada,Mobile,C022,Course 22 - Reinforcement,2025-04-27,False,,8,19,152,9,4,,1,2025-11-12
+S0056,59,Female,Germany,Mobile,C023,Course 23 - Docker,2024-06-21,True,2024-07-07,9,44,396,5,4,76.3,4,2025-09-24
+S0245,24,Female,Mexico,Mobile,C019,Course 19 - Regression,2025-04-24,True,2025-06-24,8,36,288,11,10,91.8,4,2025-08-20
+S0257,47,Female,USA,Mobile,C005,Course 5 - SQL,2024-06-17,True,2024-08-16,4,56,224,8,6,70.3,4,2025-08-25
+S0144,54,Female,Australia,Mobile,C011,Course 11 - Excel,2024-11-04,True,2025-03-12,7,51,357,7,4,87.1,3,2025-09-22
+S0012,39,Female,South Africa,Mobile,C035,Course 35 - Product,2024-08-11,True,2024-10-07,14,17,238,6,6,84.5,4,2025-11-10
+S0182,43,Male,Canada,Mobile,C011,Course 11 - Excel,2024-09-20,False,,7,20,140,5,4,,1,2025-08-27
+S0403,44,Female,Mexico,Mobile,C026,Course 26 - DevOps,2024-11-09,True,2025-02-22,10,53,530,3,3,76.9,4,2025-11-02
+S0070,44,Male,Germany,Desktop,C007,Course 7 - Deep Learning,2025-05-30,True,2025-07-12,6,26,156,10,9,74.5,2,2025-10-31
+S0418,31,Female,India,Mobile,C005,Course 5 - SQL,2025-05-14,True,2025-06-01,15,21,315,6,6,94.5,3,2025-09-09
+S0092,40,Female,Brazil,Tablet,C035,Course 35 - Product,2025-05-13,True,2025-08-04,10,26,260,9,9,87.3,4,2025-08-14
+S0352,34,Male,India,Mobile,C018,Course 18 - Time Series,2024-12-05,True,2025-01-20,11,30,330,5,5,72.7,3,2025-10-28
+S0373,36,Male,South Africa,Mobile,C009,Course 9 - Cloud,2025-02-23,True,2025-05-09,7,33,231,11,9,80.9,4,2025-11-13
+S0028,59,Female,Germany,Mobile,C016,Course 16 - R Programming,2024-10-06,True,2024-11-03,11,30,330,8,8,64.9,4,2025-06-28
+S0001,54,Female,India,Desktop,C029,Course 29 - Spark,2025-06-04,True,2025-07-25,8,48,384,4,4,65.9,3,2025-10-11
+S0494,45,Male,South Africa,Desktop,C004,Course 4 - Statistics,2025-01-13,True,2025-04-05,6,31,186,9,4,67.5,3,2025-08-29
+S0192,21,Other,Australia,Desktop,C036,Course 36 - Design,2025-01-20,True,2025-04-05,11,31,341,6,6,62.5,2,2025-10-12
+S0318,51,Male,South Africa,Tablet,C031,Course 31 - Scala,2024-12-17,True,2025-02-08,10,17,170,3,2,85.5,4,2025-10-01
+S0451,55,Male,South Africa,Mobile,C021,Course 21 - Computer Vision,2025-03-07,True,2025-04-17,7,29,203,9,3,70.7,4,2025-11-02
+S0381,46,Female,Philippines,Desktop,C040,Course 40 - Cybersecurity,2026-10-04,True,2026-12-17,11,46,506,6,6,73.6,3,2025-09-23
+S0232,19,Female,Mexico,Mobile,C006,Course 6 - Visualization,2024-12-02,False,,8,35,280,7,6,,1,2025-09-14
+S0018,17,Female,South Africa,Desktop,C038,Course 38 - Finance,2024-12-18,True,2025-04-27,8,28,224,8,7,75.9,4,2025-08-14
+S0049,24,Female,USA,Mobile,C009,Course 9 - Cloud,2024-07-13,True,2024-09-20,8,25,200,10,10,84.0,4,2025-10-05
+S0091,41,Male,Brazil,Mobile,C034,Course 34 - Communication,2025-01-07,True,2025-01-25,6,36,216,11,5,82.2,3,2025-11-16
+S0349,48,Female,Philippines,Desktop,C034,Course 34 - Communication,2025-06-11,True,2025-10-18,5,32,160,11,6,80.2,2,2025-07-30
+S0177,59,Male,Germany,Desktop,C003,Course 3 - Machine Learning,2024-10-05,True,2024-10-16,7,29,203,4,4,86.6,2,2025-08-01
+S0070,44,Male,Germany,Desktop,C018,Course 18 - Time Series,2025-05-30,True,2025-07-19,9,35,315,9,6,63.0,4,2025-09-10
+S0141,20,Female,Australia,Tablet,C017,Course 17 - Big Data,2025-02-10,True,2025-06-30,13,22,286,3,3,93.6,4,2025-05-29
+S0445,21,Male,USA,Tablet,C006,Course 6 - Visualization,2025-10-28,True,2025-11-10,10,10,100,9,7,94.6,5,2025-11-18
+S0236,39,Female,USA,Desktop,C012,Course 12 - AI Ethics,2024-10-21,True,2024-12-09,4,48,192,9,6,84.2,3,2025-11-07
+S0014,55,Male,Brazil,Mobile,C008,Course 8 - NLP,2025-07-12,True,2025-11-07,9,46,414,8,6,94.3,3,2025-10-11
+S0215,32,Female,Mexico,Desktop,C027,Course 27 - MLOps,2025-02-15,True,2025-05-30,10,49,490,11,11,89.1,4,2025-10-28
+S0294,35,Female,Canada,Mobile,C018,Course 18 - Time Series,2024-09-18,True,2024-10-28,10,31,310,11,9,72.4,4,2025-07-22
+S0114,57,Female,South Africa,Desktop,C038,Course 38 - Finance,2024-08-14,True,2024-10-20,7,29,203,8,7,74.6,4,2025-11-22
+S0260,48,Male,India,Desktop,C034,Course 34 - Communication,2024-08-12,False,,3,40,120,9,5,,1,2025-07-27
+S0339,60,Other,Australia,Mobile,C007,Course 7 - Deep Learning,2024-06-09,True,2024-07-02,8,44,352,7,4,65.4,3,2025-09-22
+S0450,50,Female,Philippines,Desktop,C038,Course 38 - Finance,2026-01-18,True,2026-04-09,8,10,80,9,9,73.7,4,2025-11-15
+S0331,63,Male,Mexico,Desktop,C015,Course 15 - Probability,2024-07-30,True,2024-08-29,9,10,90,4,4,91.8,4,2025-09-14
+S0312,61,Female,Philippines,Desktop,C032,Course 32 - Git,2026-06-01,True,2026-09-27,12,36,432,7,7,75.4,4,2025-11-17
+S0038,18,Male,UK,Desktop,C031,Course 31 - Scala,2025-09-05,True,2025-11-17,9,14,126,5,5,74.5,5,2025-10-08
+S0149,41,Female,Mexico,Mobile,C025,Course 25 - APIs,2024-06-29,True,2024-08-29,10,24,240,6,5,87.9,4,2025-10-18
+S0500,41,Female,South Africa,Desktop,C040,Course 40 - Cybersecurity,2024-06-11,True,2024-09-03,11,41,451,6,6,73.4,2,2025-09-28
+S0414,35,Male,Philippines,Tablet,C030,Course 30 - Hadoop,2024-08-10,True,2024-09-09,9,38,342,4,4,81.5,4,2025-09-06
+S0085,36,Male,USA,Mobile,C019,Course 19 - Regression,2024-06-13,True,2024-08-05,10,20,200,7,4,75.5,3,2025-10-16
+S0310,44,Female,South Africa,Desktop,C027,Course 27 - MLOps,2024-11-15,True,2024-12-15,7,34,238,4,4,91.4,5,2025-09-30
+S0350,20,Male,UK,Tablet,C032,Course 32 - Git,2026-09-15,True,2026-11-04,11,37,407,9,9,90.4,5,2025-09-22
+S0266,26,Male,Brazil,Desktop,C016,Course 16 - R Programming,2025-06-12,True,2025-08-16,9,57,513,11,9,85.8,4,2025-10-22
+S0362,21,Male,Australia,Mobile,C019,Course 19 - Regression,2025-03-27,True,2025-05-10,9,34,306,5,3,75.2,4,2025-09-21
+S0261,55,Male,UK,Mobile,C033,Course 33 - Leadership,2026-01-15,True,2026-02-16,14,57,798,7,6,80.9,3,2025-07-04
+S0227,59,Male,South Africa,Desktop,C023,Course 23 - Docker,2024-09-12,True,2024-12-25,8,45,360,9,9,74.5,2,2025-10-03
+S0473,40,Male,India,Mobile,C015,Course 15 - Probability,2025-04-23,True,2025-05-17,7,19,133,6,4,82.4,3,2025-10-18
+S0237,20,Male,Brazil,Desktop,C016,Course 16 - R Programming,2025-10-31,True,2026-01-06,7,32,224,9,7,91.8,3,2025-11-16
+S0117,43,Male,Brazil,Mobile,C011,Course 11 - Excel,2025-09-07,True,2025-11-08,17,58,986,7,7,87.1,3,2025-10-06
+S0097,60,Male,Mexico,Mobile,C038,Course 38 - Finance,2026-03-23,True,2026-05-13,10,34,340,9,6,73.2,3,2025-09-01
+S0474,55,Female,Canada,Tablet,C010,Course 10 - Business,2024-09-01,True,2024-12-05,7,10,70,9,9,74.4,3,2025-10-23
+S0431,37,Male,UK,Desktop,C040,Course 40 - Cybersecurity,2024-07-21,True,2024-09-29,9,43,387,8,5,70.6,4,2025-07-02
+S0143,29,Male,Germany,Desktop,C025,Course 25 - APIs,2024-07-16,True,2024-09-10,2,32,64,7,3,71.8,4,2025-09-15
+S0460,43,Female,UK,Mobile,C034,Course 34 - Communication,2024-07-02,True,2024-07-09,4,28,112,6,3,67.8,4,2025-09-30
+S0434,21,Male,Mexico,Mobile,C017,Course 17 - Big Data,2025-08-30,True,2025-10-27,5,33,165,3,2,83.7,3,2025-11-11
+S0493,64,Male,Mexico,Mobile,C001,Course 1 - Python,2025-03-05,True,2025-05-28,7,50,350,6,3,72.4,4,2025-09-28
+S0461,41,Female,Philippines,Mobile,C007,Course 7 - Deep Learning,2024-10-18,True,2024-11-24,7,33,231,7,5,68.2,4,2025-09-17
+S0112,48,Female,USA,Desktop,C039,Course 39 - Entrepreneurship,2025-09-14,True,2025-11-20,9,15,135,8,7,73.7,2,2025-08-08
+S0111,50,Female,UK,Mobile,C015,Course 15 - Probability,2025-10-09,True,2025-10-09,8,43,344,7,6,71.7,4,2025-08-08
+S0477,31,Female,USA,Tablet,C025,Course 25 - APIs,2025-10-31,True,2026-02-12,8,36,288,3,2,59.9,3,2025-10-12
+S0015,39,Male,USA,Mobile,C035,Course 35 - Product,2026-08-14,True,2026-10-28,11,33,363,6,6,66.9,3,2025-08-17
+S0134,16,Female,India,Desktop,C003,Course 3 - Machine Learning,2024-12-15,True,2025-02-18,8,37,296,7,6,99.8,4,2025-08-19
+S0405,41,Male,Philippines,Mobile,C010,Course 10 - Business,2024-11-03,True,2025-02-01,9,58,522,4,2,76.1,4,2025-09-15
+S0010,26,Female,Germany,Desktop,C021,Course 21 - Computer Vision,2024-08-02,True,2024-09-21,6,66,396,6,3,89.2,3,2025-09-20
+S0021,45,Male,South Africa,Mobile,C030,Course 30 - Hadoop,2024-06-28,True,2024-09-10,9,59,531,9,7,86.2,4,2025-11-12
+S0345,45,Female,UK,Desktop,C014,Course 14 - DS Project,2024-06-30,True,2024-08-28,7,54,378,5,5,100.0,4,2025-11-07
+S0132,42,Other,Mexico,Desktop,C037,Course 37 - Marketing,2025-09-05,True,2025-09-22,11,34,374,8,7,88.4,3,2025-09-20
+S0320,19,Female,Mexico,Mobile,C034,Course 34 - Communication,2024-11-29,True,2024-12-25,8,26,208,7,5,88.2,3,2025-08-31
+S0273,57,Female,India,Mobile,C015,Course 15 - Probability,2024-12-10,True,2025-01-31,8,10,80,8,6,68.2,3,2025-07-20
+S0190,18,Female,Philippines,Desktop,C005,Course 5 - SQL,2024-12-26,True,2025-01-22,3,40,120,8,5,91.2,3,2025-09-18
+S0489,29,Female,Germany,Mobile,C026,Course 26 - DevOps,2025-05-08,True,2025-05-18,6,49,294,4,4,72.9,4,2025-08-24
+S0213,52,Female,USA,Mobile,C034,Course 34 - Communication,2028-10-21,False,,5,38,190,7,1,,2,2025-08-18
+S0122,49,Female,Philippines,Desktop,C040,Course 40 - Cybersecurity,2024-12-16,True,2024-12-28,9,10,90,7,7,76.1,3,2025-11-15
+S0099,40,Female,Australia,Mobile,C031,Course 31 - Scala,2024-09-27,True,2024-10-09,5,25,125,9,5,87.4,2,2025-10-20
+S0317,56,Male,South Africa,Desktop,C003,Course 3 - Machine Learning,2025-02-21,True,2025-04-18,6,71,426,10,9,89.4,3,2025-10-06
+S0225,34,Male,Germany,Tablet,C031,Course 31 - Scala,2024-07-23,True,2024-09-30,10,18,180,11,7,75.4,5,2025-10-28
+S0089,62,Male,India,Desktop,C011,Course 11 - Excel,2027-02-05,True,2027-05-12,10,36,360,8,8,100.0,4,2025-09-12
+S0250,35,Male,India,Mobile,C009,Course 9 - Cloud,2024-07-16,False,,5,25,125,4,1,,4,2025-10-10
+S0135,50,Female,USA,Mobile,C035,Course 35 - Product,2025-01-12,True,2025-02-04,4,26,104,6,4,71.9,4,2025-11-18
+S0046,40,Female,India,Mobile,C033,Course 33 - Leadership,2025-01-26,False,,7,38,266,3,2,,3,2025-11-15
+S0426,47,Female,South Africa,Tablet,C019,Course 19 - Regression,2024-07-06,True,2024-07-17,10,34,340,6,5,81.0,5,2025-09-19
+S0171,17,Female,UK,Mobile,C026,Course 26 - DevOps,2028-04-05,True,2028-05-16,4,45,180,3,3,83.9,3,2025-08-03
+S0219,43,Female,UK,Mobile,C001,Course 1 - Python,2024-07-04,True,2024-09-09,7,51,357,5,5,50.6,2,2025-09-23
+S0013,51,Female,USA,Desktop,C011,Course 11 - Excel,2026-12-21,True,2027-03-23,5,31,155,7,7,100.0,3,2025-09-15
+S0322,29,Other,Canada,Mobile,C025,Course 25 - APIs,2024-11-03,True,2025-02-01,10,34,340,5,4,64.3,3,2025-08-01
+S0199,59,Male,South Africa,Tablet,C029,Course 29 - Spark,2024-06-18,True,2024-10-03,5,23,115,7,6,81.8,4,2025-08-25
+S0383,55,Male,Germany,Mobile,C033,Course 33 - Leadership,2027-04-04,False,,6,38,228,7,5,,4,2025-11-08
+S0477,31,Female,USA,Tablet,C003,Course 3 - Machine Learning,2025-10-31,False,,2,44,88,4,2,,4,2025-06-22
+S0145,42,Female,Mexico,Desktop,C012,Course 12 - AI Ethics,2024-06-05,True,2024-07-05,9,25,225,6,6,74.5,4,2025-09-13
+S0292,31,Female,Mexico,Mobile,C033,Course 33 - Leadership,2026-11-13,True,2026-12-10,10,61,610,11,8,61.1,3,2025-11-15
+S0472,63,Female,Canada,Desktop,C009,Course 9 - Cloud,2026-09-03,True,2026-09-17,11,37,407,3,3,88.9,4,2025-09-28
+S0251,51,Male,Canada,Mobile,C033,Course 33 - Leadership,2025-01-24,False,,5,39,195,4,0,,1,2025-06-09
+S0074,49,Female,Brazil,Desktop,C012,Course 12 - AI Ethics,2026-10-10,True,2026-11-21,6,38,228,10,7,82.6,3,2025-09-21
+S0139,18,Other,Philippines,Mobile,C028,Course 28 - Model Deployment,2025-03-21,True,2025-05-27,11,38,418,10,8,70.5,4,2025-07-23
+S0236,39,Female,USA,Desktop,C013,Course 13 - Algorithms,2024-10-21,True,2025-03-07,12,56,672,10,10,59.0,1,2025-09-02
+S0340,23,Female,Australia,Mobile,C006,Course 6 - Visualization,2024-06-19,True,2024-11-13,5,18,90,3,1,82.0,2,2025-09-04
+S0303,55,Male,Australia,Tablet,C028,Course 28 - Model Deployment,2025-10-07,True,2026-01-11,12,35,420,6,6,91.1,5,2025-08-11
+S0365,52,Male,South Africa,Mobile,C033,Course 33 - Leadership,2025-10-02,True,2025-10-21,8,15,120,4,3,82.7,5,2025-05-22
+S0287,24,Male,Australia,Desktop,C029,Course 29 - Spark,2024-08-16,True,2024-09-05,9,34,306,3,2,88.4,4,2025-06-20
+S0006,36,Female,Canada,Mobile,C036,Course 36 - Design,2024-08-17,True,2024-09-24,8,32,256,5,5,72.8,4,2025-11-09
+S0037,59,Female,Brazil,Mobile,C021,Course 21 - Computer Vision,2024-08-15,True,2024-10-18,7,36,252,11,9,78.6,3,2025-06-28
+S0271,46,Male,Germany,Tablet,C022,Course 22 - Reinforcement,2026-01-16,False,,6,51,306,9,5,,2,2025-07-20
+S0358,43,Female,South Africa,Desktop,C019,Course 19 - Regression,2024-10-07,True,2024-11-29,11,24,264,8,8,82.9,5,2025-10-08
+S0350,20,Male,UK,Tablet,C018,Course 18 - Time Series,2026-09-15,True,2026-12-15,11,23,253,5,5,74.7,4,2025-10-03
+S0012,39,Female,South Africa,Mobile,C034,Course 34 - Communication,2024-08-11,True,2024-09-05,10,27,270,9,6,72.7,3,2025-10-15
+S0040,22,Male,Philippines,Desktop,C031,Course 31 - Scala,2026-01-04,True,2026-02-26,6,28,168,4,2,71.3,3,2025-08-10
+S0482,18,Male,Germany,Mobile,C024,Course 24 - Kubernetes,2024-08-11,True,2024-08-25,4,19,76,11,5,81.6,2,2025-10-16
+S0457,34,Female,Brazil,Tablet,C038,Course 38 - Finance,2024-12-17,True,2025-03-17,10,10,100,9,6,60.7,4,2025-11-25
+S0004,58,Male,Brazil,Desktop,C009,Course 9 - Cloud,2024-11-14,True,2024-12-24,7,44,308,5,5,80.6,4,2025-08-15
+S0300,23,Male,India,Mobile,C020,Course 20 - Classification,2024-12-25,True,2025-03-16,9,26,234,11,8,78.4,4,2025-10-26
+S0278,63,Male,UK,Tablet,C024,Course 24 - Kubernetes,2025-03-02,True,2025-04-29,7,40,280,7,5,70.6,3,2025-10-15
+S0248,44,Male,India,Mobile,C012,Course 12 - AI Ethics,2025-04-25,True,2025-06-16,8,27,216,5,4,79.6,3,2025-06-02
+S0222,47,Male,USA,Desktop,C027,Course 27 - MLOps,2024-10-02,True,2024-12-04,6,13,78,3,2,77.7,4,2025-10-12
+S0332,27,Female,Philippines,Desktop,C008,Course 8 - NLP,2025-11-10,True,2026-01-08,10,23,230,8,6,72.9,3,2025-10-09
+S0224,16,Male,Australia,Mobile,C005,Course 5 - SQL,2025-01-10,False,,5,68,340,10,6,,1,2025-10-22
+S0278,63,Male,UK,Tablet,C017,Course 17 - Big Data,2025-03-02,True,2025-04-04,8,44,352,9,7,62.6,5,2025-09-10
+S0174,21,Female,Brazil,Tablet,C013,Course 13 - Algorithms,2025-04-19,True,2025-06-29,7,26,182,10,4,70.0,4,2025-07-16
+S0022,53,Female,UK,Desktop,C006,Course 6 - Visualization,2024-11-17,True,2024-11-25,11,80,880,4,4,75.4,3,2025-08-09
+S0389,37,Male,UK,Desktop,C026,Course 26 - DevOps,2024-07-17,True,2024-07-22,7,59,413,6,5,81.3,3,2025-11-03
+S0207,64,Male,UK,Tablet,C030,Course 30 - Hadoop,2024-09-10,True,2024-11-11,11,35,385,6,4,77.3,4,2025-09-30
+S0041,36,Male,UK,Desktop,C021,Course 21 - Computer Vision,2024-11-04,False,,8,18,144,7,6,,4,2025-11-04
+S0177,59,Male,Germany,Desktop,C015,Course 15 - Probability,2024-10-05,True,2025-01-11,6,54,324,8,6,76.0,3,2025-10-20
+S0030,64,Male,India,Desktop,C003,Course 3 - Machine Learning,2025-06-22,True,2025-10-13,11,23,253,6,3,83.9,5,2025-11-05
+S0124,63,Female,India,Mobile,C032,Course 32 - Git,2026-04-26,False,,4,25,100,4,2,,3,2025-10-04
+S0183,40,Other,Canada,Tablet,C036,Course 36 - Design,2025-07-03,True,2025-07-27,9,30,270,4,4,78.3,4,2025-10-28
+S0495,61,Female,India,Mobile,C034,Course 34 - Communication,2025-12-12,True,2026-02-25,9,34,306,9,6,84.7,3,2025-07-14
+S0136,52,Other,Australia,Desktop,C040,Course 40 - Cybersecurity,2024-11-27,True,2024-12-18,9,61,549,5,3,56.7,2,2025-10-25
+S0419,29,Female,Canada,Desktop,C019,Course 19 - Regression,2025-02-21,False,,8,24,192,6,6,,2,2025-10-17
+S0321,48,Male,Brazil,Desktop,C025,Course 25 - APIs,2025-07-18,False,,6,22,132,7,6,,3,2025-10-13
+S0149,41,Female,Mexico,Mobile,C013,Course 13 - Algorithms,2024-06-29,False,,5,10,50,5,3,,3,2025-06-10
+S0421,38,Male,Brazil,Tablet,C002,Course 2 - Data Science,2024-09-19,True,2024-09-26,11,26,286,4,4,74.6,3,2025-11-04
+S0299,64,Male,South Africa,Desktop,C034,Course 34 - Communication,2025-09-21,False,,6,29,174,9,5,,3,2025-11-11
+S0481,44,Female,Canada,Mobile,C006,Course 6 - Visualization,2024-06-28,True,2024-10-12,6,17,102,8,4,90.0,4,2025-10-24
+S0426,47,Female,South Africa,Tablet,C008,Course 8 - NLP,2024-07-06,False,,5,16,80,3,2,,2,2025-07-10
+S0055,22,Male,South Africa,Mobile,C013,Course 13 - Algorithms,2025-04-13,False,,4,35,140,9,4,,1,2025-07-13
+S0397,55,Male,Germany,Tablet,C016,Course 16 - R Programming,2024-07-24,True,2024-12-10,8,32,256,10,8,67.5,3,2025-10-07
+S0131,37,Male,Canada,Desktop,C039,Course 39 - Entrepreneurship,2024-11-26,True,2024-12-24,10,55,550,4,4,66.8,3,2025-07-26
+S0298,26,Male,UK,Desktop,C024,Course 24 - Kubernetes,2024-08-14,True,2024-12-23,7,26,182,7,4,75.9,4,2025-06-13
+S0127,52,Male,Germany,Mobile,C006,Course 6 - Visualization,2024-07-08,True,2024-08-08,11,58,638,3,3,71.2,4,2025-11-22
+S0243,31,Female,Australia,Mobile,C001,Course 1 - Python,2024-07-08,True,2024-10-11,8,36,288,4,4,55.3,2,2025-10-18
+S0148,30,Male,India,Desktop,C012,Course 12 - AI Ethics,2027-09-17,True,2027-11-05,6,34,204,8,6,76.9,4,2025-10-18
+S0320,19,Female,Mexico,Mobile,C036,Course 36 - Design,2024-11-29,True,2025-03-07,9,57,513,5,3,76.3,5,2025-11-24
+S0329,32,Male,Philippines,Desktop,C020,Course 20 - Classification,2025-05-22,True,2025-09-10,9,24,216,11,10,94.3,3,2025-10-03
+S0120,23,Male,Germany,Mobile,C036,Course 36 - Design,2025-02-24,False,,3,44,132,11,1,,3,2025-10-19
+S0412,51,Female,UK,Mobile,C021,Course 21 - Computer Vision,2025-08-14,True,2025-11-28,11,51,561,10,8,75.6,4,2025-11-03
+S0311,33,Male,Canada,Desktop,C033,Course 33 - Leadership,2024-07-18,True,2024-10-05,6,22,132,7,6,91.3,5,2025-08-28
+S0175,43,Male,South Africa,Mobile,C022,Course 22 - Reinforcement,2025-11-28,False,,6,36,216,6,3,,2,2025-09-02
+S0305,50,Male,USA,Desktop,C040,Course 40 - Cybersecurity,2024-06-20,True,2024-08-06,10,18,180,9,9,82.9,5,2025-10-08
+S0400,58,Male,South Africa,Desktop,C024,Course 24 - Kubernetes,2024-12-14,False,,7,46,322,11,8,,3,2025-08-05
+S0082,29,Female,Canada,Mobile,C006,Course 6 - Visualization,2025-06-10,True,2025-07-19,9,29,261,6,6,87.3,5,2025-08-24
+S0385,39,Female,Australia,Mobile,C036,Course 36 - Design,2025-02-09,True,2025-05-17,8,24,192,5,3,84.7,4,2025-10-05
+S0059,50,Female,UK,Mobile,C005,Course 5 - SQL,2026-07-26,False,,4,49,196,4,3,,2,2025-08-31
+S0429,40,Male,UK,Mobile,C035,Course 35 - Product,2025-03-19,True,2025-04-11,7,28,196,4,3,78.4,3,2025-11-07
+S0480,37,Male,Australia,Mobile,C001,Course 1 - Python,2024-12-14,True,2025-02-18,8,28,224,4,4,82.3,4,2025-09-28
+S0093,60,Female,Canada,Tablet,C023,Course 23 - Docker,2025-07-25,True,2025-10-22,5,34,170,7,5,78.3,3,2025-11-18
+S0357,59,Male,Germany,Mobile,C013,Course 13 - Algorithms,2025-07-07,True,2025-08-03,3,32,96,6,5,96.6,5,2025-11-02
+S0378,33,Other,Germany,Desktop,C001,Course 1 - Python,2025-11-20,True,2026-01-31,11,53,583,11,10,77.3,2,2025-08-21
+S0468,16,Female,UK,Desktop,C024,Course 24 - Kubernetes,2026-01-28,True,2026-04-16,6,57,342,8,5,75.3,4,2025-09-11
+S0159,38,Other,USA,Mobile,C022,Course 22 - Reinforcement,2024-12-21,True,2025-02-11,8,39,312,4,4,86.3,3,2025-08-21
+S0428,37,Female,South Africa,Desktop,C033,Course 33 - Leadership,2024-09-09,True,2024-12-15,3,33,99,10,6,88.8,4,2025-10-16
+S0324,63,Male,South Africa,Mobile,C010,Course 10 - Business,2025-06-23,True,2025-08-16,7,35,245,6,5,90.6,4,2025-06-11
+S0448,45,Male,USA,Desktop,C037,Course 37 - Marketing,2025-03-03,True,2025-05-27,13,10,130,10,10,83.0,3,2025-09-19
+S0449,62,Male,Germany,Mobile,C006,Course 6 - Visualization,2024-08-17,True,2024-12-24,8,41,328,3,1,70.2,3,2025-09-14
+S0008,34,Male,USA,Desktop,C030,Course 30 - Hadoop,2024-07-09,True,2024-10-03,9,21,189,8,7,76.0,4,2025-11-14
+S0388,62,Female,South Africa,Desktop,C020,Course 20 - Classification,2024-10-20,True,2024-12-25,8,53,424,3,3,81.9,3,2025-09-07
+S0030,64,Male,India,Desktop,C009,Course 9 - Cloud,2025-06-22,True,2025-07-14,10,34,340,4,4,86.1,3,2025-08-26
+S0110,50,Male,India,Desktop,C038,Course 38 - Finance,2025-07-31,True,2025-10-23,5,17,85,10,8,89.8,4,2025-09-28
+S0197,48,Female,USA,Mobile,C036,Course 36 - Design,2024-11-22,True,2025-01-02,9,36,324,11,10,100.0,4,2025-10-15
+S0238,49,Female,Philippines,Mobile,C018,Course 18 - Time Series,2025-09-07,True,2025-09-11,8,27,216,11,7,78.3,2,2025-11-12
+S0354,50,Male,South Africa,Desktop,C032,Course 32 - Git,2025-07-01,True,2025-08-09,3,29,87,5,2,71.2,3,2025-10-09
+S0479,20,Male,Australia,Mobile,C039,Course 39 - Entrepreneurship,2025-04-03,True,2025-07-15,5,17,85,7,5,91.5,4,2025-08-28
+S0288,56,Female,Mexico,Desktop,C027,Course 27 - MLOps,2025-02-23,False,,15,15,225,6,5,,2,2025-10-02
+S0047,29,Male,Brazil,Mobile,C032,Course 32 - Git,2024-06-20,True,2024-08-03,8,42,336,8,7,67.7,4,2025-10-06
+S0087,60,Male,Canada,Desktop,C038,Course 38 - Finance,2025-07-08,True,2025-08-19,7,45,315,4,4,69.5,4,2025-11-04
+S0346,48,Female,Canada,Mobile,C009,Course 9 - Cloud,2025-02-25,True,2025-05-13,5,57,285,7,3,73.2,4,2025-11-08
+S0333,37,Male,Mexico,Mobile,C014,Course 14 - DS Project,2025-11-14,True,2025-12-28,9,37,333,5,4,70.8,4,2025-11-17
+S0326,23,Male,Germany,Mobile,C007,Course 7 - Deep Learning,2024-08-16,True,2024-09-29,10,48,480,10,8,74.7,3,2025-10-20
+S0206,64,Male,Australia,Desktop,C018,Course 18 - Time Series,2024-07-12,True,2024-10-16,7,36,252,3,2,73.6,4,2025-07-30
+S0415,16,Male,Philippines,Desktop,C026,Course 26 - DevOps,2024-07-11,True,2024-07-22,8,53,424,9,7,96.8,3,2025-10-28
+S0233,26,Male,Philippines,Mobile,C018,Course 18 - Time Series,2024-08-30,True,2024-12-02,6,10,60,8,4,71.0,4,2025-11-04
+S0118,22,Male,Mexico,Desktop,C030,Course 30 - Hadoop,2025-04-24,True,2025-06-06,6,28,168,3,2,75.5,4,2025-08-01
+S0209,54,Female,India,Desktop,C033,Course 33 - Leadership,2024-06-26,True,2024-09-06,6,40,240,7,4,67.4,3,2025-10-04
+S0433,57,Male,Philippines,Desktop,C022,Course 22 - Reinforcement,2024-08-06,False,,6,21,126,10,10,,1,2025-08-22
+S0280,17,Female,India,Tablet,C039,Course 39 - Entrepreneurship,2024-12-25,True,2025-03-18,12,17,204,10,8,69.1,4,2025-11-17
+S0450,50,Female,Philippines,Desktop,C010,Course 10 - Business,2026-01-18,True,2026-01-20,5,22,110,11,7,71.8,3,2025-09-05
+S0031,42,Male,Germany,Desktop,C020,Course 20 - Classification,2025-12-11,True,2025-12-14,13,45,585,10,9,95.9,5,2025-09-13
+S0398,48,Female,South Africa,Tablet,C030,Course 30 - Hadoop,2025-10-04,False,,2,23,46,4,1,,2,2025-10-30
+S0242,63,Other,Brazil,Mobile,C037,Course 37 - Marketing,2024-11-14,True,2025-02-06,10,48,480,10,7,76.1,3,2025-11-08
+S0151,28,Male,Brazil,Mobile,C007,Course 7 - Deep Learning,2025-07-10,True,2025-09-05,5,63,315,9,4,100.0,5,2025-10-18
+S0275,22,Female,Philippines,Desktop,C017,Course 17 - Big Data,2024-09-17,True,2025-01-15,6,52,312,7,4,59.4,2,2025-10-15
+S0427,38,Female,India,Mobile,C030,Course 30 - Hadoop,2025-03-11,True,2025-03-16,11,25,275,5,5,81.1,5,2025-09-20
+S0115,54,Male,India,Tablet,C003,Course 3 - Machine Learning,2025-05-20,True,2025-08-15,7,51,357,4,3,60.3,5,2025-10-15
+S0464,38,Female,India,Mobile,C002,Course 2 - Data Science,2026-02-18,True,2026-06-05,14,35,490,9,8,74.3,4,2025-10-13
+S0353,19,Female,USA,Desktop,C032,Course 32 - Git,2024-08-26,True,2024-09-05,8,18,144,8,6,83.4,4,2025-09-28
+S0444,19,Male,Germany,Desktop,C017,Course 17 - Big Data,2026-04-30,True,2026-06-29,9,14,126,4,4,81.7,3,2025-07-05
+S0115,54,Male,India,Tablet,C037,Course 37 - Marketing,2025-05-20,False,,4,16,64,5,4,,2,2025-08-20
+S0384,61,Female,Australia,Desktop,C020,Course 20 - Classification,2025-03-05,False,,6,30,180,11,10,,1,2025-07-20
+S0273,57,Female,India,Mobile,C014,Course 14 - DS Project,2024-12-10,False,,9,31,279,8,5,,3,2025-11-21
+S0255,34,Female,Philippines,Desktop,C022,Course 22 - Reinforcement,2026-07-27,True,2026-10-11,1,32,32,11,8,80.5,5,2025-11-16
+S0415,16,Male,Philippines,Desktop,C032,Course 32 - Git,2024-07-11,True,2024-10-07,7,40,280,11,9,85.8,4,2025-09-13
+S0096,30,Female,Germany,Desktop,C010,Course 10 - Business,2024-09-14,False,,5,58,290,11,5,,1,2025-09-15
+S0420,27,Female,India,Desktop,C040,Course 40 - Cybersecurity,2025-01-31,True,2025-06-03,11,34,374,3,2,66.3,3,2025-11-12
+S0076,51,Male,Brazil,Desktop,C013,Course 13 - Algorithms,2025-06-04,True,2025-08-25,6,43,258,5,5,75.2,2,2025-09-19
+S0113,20,Male,Mexico,Desktop,C001,Course 1 - Python,2026-02-21,True,2026-04-03,9,41,369,3,0,68.9,3,2025-10-28
+S0185,48,Female,UK,Mobile,C005,Course 5 - SQL,2025-01-10,True,2025-04-12,8,10,80,8,6,100.0,3,2025-11-07
+S0309,40,Female,Mexico,Tablet,C022,Course 22 - Reinforcement,2024-11-03,True,2024-11-22,7,16,112,6,2,76.9,2,2025-08-21
+S0347,43,Female,Philippines,Mobile,C003,Course 3 - Machine Learning,2025-08-08,True,2025-08-14,9,28,252,5,4,78.7,2,2025-11-16
+S0077,29,Male,USA,Mobile,C011,Course 11 - Excel,2025-02-02,False,,3,41,123,5,0,,3,2025-10-09
+S0290,34,Male,Mexico,Desktop,C031,Course 31 - Scala,2024-12-28,True,2025-04-13,9,26,234,10,9,87.7,4,2025-10-04
+S0254,18,Male,India,Desktop,C012,Course 12 - AI Ethics,2025-02-25,False,,2,36,72,6,1,,2,2025-09-07
+S0218,17,Male,South Africa,Desktop,C021,Course 21 - Computer Vision,2025-06-23,True,2025-08-14,8,36,288,5,5,76.9,4,2025-11-18
+S0229,47,Female,India,Desktop,C024,Course 24 - Kubernetes,2024-06-09,True,2024-08-22,8,28,224,8,5,100.0,4,2025-10-28
+S0198,57,Male,Mexico,Desktop,C006,Course 6 - Visualization,2024-06-23,True,2024-07-25,10,33,330,9,9,73.8,3,2025-09-16
+S0314,17,Female,Australia,Mobile,C027,Course 27 - MLOps,2025-03-06,True,2025-05-11,8,44,352,11,9,91.0,5,2025-11-01
+S0095,44,Male,Australia,Mobile,C014,Course 14 - DS Project,2024-07-07,True,2024-09-18,8,46,368,9,8,100.0,5,2025-11-01
+S0142,41,Female,Philippines,Mobile,C031,Course 31 - Scala,2025-05-26,True,2025-08-27,11,47,517,3,3,90.1,3,2025-08-15
+S0154,64,Male,Philippines,Desktop,C038,Course 38 - Finance,2025-04-29,True,2025-08-06,12,42,504,10,10,97.0,4,2025-11-21
+S0342,42,Male,Brazil,Desktop,C022,Course 22 - Reinforcement,2026-01-23,True,2026-04-01,9,22,198,5,5,78.9,4,2025-10-08
+S0253,41,Male,UK,Desktop,C019,Course 19 - Regression,2025-05-16,True,2025-08-16,7,22,154,5,5,59.6,3,2025-08-22
+S0191,54,Female,India,Desktop,C024,Course 24 - Kubernetes,2024-12-25,True,2025-04-10,6,21,126,10,9,81.7,3,2025-08-08
+S0325,35,Male,Canada,Desktop,C012,Course 12 - AI Ethics,2024-07-29,True,2024-10-10,13,47,611,6,6,77.1,4,2025-09-23
+S0383,55,Male,Germany,Mobile,C004,Course 4 - Statistics,2027-04-04,True,2027-06-29,7,23,161,5,5,88.6,4,2025-09-20
+S0374,47,Male,Mexico,Desktop,C008,Course 8 - NLP,2024-07-14,False,,3,46,138,6,2,,3,2025-09-30
+S0413,60,Female,Brazil,Mobile,C023,Course 23 - Docker,2024-06-29,True,2024-09-08,5,38,190,8,3,68.8,3,2025-08-13
+S0407,65,Male,Germany,Desktop,C033,Course 33 - Leadership,2024-11-20,False,,2,17,34,9,5,,3,2025-09-02
+S0463,41,Female,Philippines,Mobile,C035,Course 35 - Product,2025-05-05,True,2025-05-31,5,33,165,7,3,62.3,3,2025-10-25
+S0491,20,Male,UK,Desktop,C008,Course 8 - NLP,2026-01-06,True,2026-01-11,14,49,686,7,6,63.6,1,2025-08-26
+S0098,16,Female,India,Mobile,C038,Course 38 - Finance,2024-08-05,True,2024-08-21,9,45,405,9,8,85.0,4,2025-10-02
+S0316,31,Male,Brazil,Mobile,C013,Course 13 - Algorithms,2024-10-13,True,2025-03-07,11,64,704,6,5,79.8,3,2025-10-05
+S0391,17,Male,UK,Desktop,C002,Course 2 - Data Science,2024-12-25,True,2025-02-24,9,22,198,10,10,75.2,4,2025-09-22
+S0379,40,Male,South Africa,Desktop,C038,Course 38 - Finance,2025-07-14,False,,4,53,212,8,7,,3,2025-10-16
+S0172,57,Male,Germany,Mobile,C004,Course 4 - Statistics,2024-09-25,True,2024-11-15,10,13,130,3,2,70.7,4,2025-07-25
+S0267,43,Male,Brazil,Desktop,C025,Course 25 - APIs,2024-06-19,False,,7,10,70,8,4,,3,2025-06-29
+S0043,54,Female,USA,Mobile,C001,Course 1 - Python,2025-02-27,True,2025-03-14,10,36,360,9,7,67.2,3,2025-11-15
+S0169,37,Female,Brazil,Mobile,C011,Course 11 - Excel,2024-09-02,True,2024-10-20,17,53,901,3,3,72.9,3,2025-08-27
+S0102,39,Other,Philippines,Desktop,C036,Course 36 - Design,2025-01-26,True,2025-02-15,7,46,322,5,4,81.1,3,2025-11-12
+S0452,31,Female,India,Mobile,C038,Course 38 - Finance,2024-12-25,True,2025-01-07,13,37,481,9,9,85.7,2,2025-08-07
+S0362,21,Male,Australia,Mobile,C009,Course 9 - Cloud,2025-03-27,True,2025-06-02,8,44,352,5,3,72.4,3,2025-11-04
+S0143,29,Male,Germany,Desktop,C006,Course 6 - Visualization,2024-07-16,True,2024-08-24,8,32,256,10,8,76.1,3,2025-10-04
+S0455,57,Male,UK,Mobile,C014,Course 14 - DS Project,2024-11-04,True,2025-01-08,7,25,175,7,5,72.6,3,2025-08-14
+S0343,49,Male,USA,Tablet,C011,Course 11 - Excel,2024-12-13,True,2025-03-03,10,25,250,3,2,87.9,4,2025-11-15
+S0494,45,Male,South Africa,Desktop,C005,Course 5 - SQL,2025-01-13,False,,4,12,48,4,2,,2,2025-08-14
+S0080,30,Female,UK,Mobile,C011,Course 11 - Excel,2024-07-05,True,2024-09-30,11,37,407,4,4,73.9,3,2025-08-01
+S0476,16,Female,UK,Desktop,C013,Course 13 - Algorithms,2024-08-24,True,2024-10-15,8,65,520,8,5,91.3,4,2025-10-19
+S0302,53,Male,India,Mobile,C013,Course 13 - Algorithms,2024-07-03,True,2024-08-07,8,20,160,11,3,68.6,4,2025-11-24
+S0483,27,Male,UK,Desktop,C040,Course 40 - Cybersecurity,2024-06-06,True,2024-10-02,8,30,240,3,2,72.7,3,2025-08-31
+S0230,21,Male,Mexico,Desktop,C009,Course 9 - Cloud,2025-08-22,True,2025-11-21,15,53,795,6,6,83.5,2,2025-10-10
+S0210,17,Female,UK,Desktop,C029,Course 29 - Spark,2024-08-04,True,2024-12-03,11,22,242,5,4,77.3,4,2025-11-07
+S0041,36,Male,UK,Desktop,C022,Course 22 - Reinforcement,2024-11-04,True,2024-12-25,8,27,216,4,3,72.3,5,2025-09-16
+S0345,45,Female,UK,Desktop,C021,Course 21 - Computer Vision,2024-06-30,True,2024-08-10,9,10,90,7,7,87.5,4,2025-09-12
+S0425,17,Male,USA,Mobile,C034,Course 34 - Communication,2025-02-09,True,2025-04-18,5,54,270,7,2,77.2,4,2025-09-08
+S0088,33,Female,Philippines,Desktop,C013,Course 13 - Algorithms,2024-08-28,False,,4,10,40,6,5,,2,2025-10-02
+S0138,29,Female,Germany,Desktop,C020,Course 20 - Classification,2024-12-28,False,,5,36,180,6,5,,2,2025-10-27
+S0385,39,Female,Australia,Mobile,C007,Course 7 - Deep Learning,2025-02-09,False,,4,35,140,3,1,,3,2025-08-18
+S0432,64,Female,Brazil,Desktop,C021,Course 21 - Computer Vision,2025-09-30,True,2025-10-31,6,25,150,8,4,56.3,4,2025-09-26
+S0407,65,Male,Germany,Desktop,C021,Course 21 - Computer Vision,2024-11-20,True,2025-03-10,11,30,330,11,11,72.0,3,2025-10-07
+S0404,57,Female,Australia,Desktop,C029,Course 29 - Spark,2025-08-07,False,,5,50,250,7,6,,4,2025-11-16
+S0291,63,Female,Philippines,Desktop,C003,Course 3 - Machine Learning,2024-11-05,True,2025-01-13,8,37,296,11,11,66.8,3,2025-10-07
+S0247,31,Male,South Africa,Mobile,C026,Course 26 - DevOps,2024-10-24,True,2024-12-24,6,25,150,11,5,84.0,3,2025-10-11
+S0361,61,Female,Canada,Mobile,C007,Course 7 - Deep Learning,2024-07-15,True,2024-08-30,5,25,125,6,2,61.6,4,2025-09-11
+S0119,24,Male,Germany,Tablet,C023,Course 23 - Docker,2025-06-12,True,2025-08-09,12,37,444,10,10,73.6,3,2025-11-12
+S0133,50,Male,Germany,Mobile,C031,Course 31 - Scala,2025-04-28,True,2025-05-28,9,20,180,4,2,66.5,2,2025-10-04
+S0179,35,Other,South Africa,Mobile,C025,Course 25 - APIs,2025-03-27,True,2025-05-10,8,13,104,8,5,63.0,2,2025-09-11
+S0241,26,Male,Philippines,Desktop,C036,Course 36 - Design,2024-11-03,True,2024-11-06,6,10,60,4,4,83.3,5,2025-10-18
+S0469,62,Male,Mexico,Mobile,C027,Course 27 - MLOps,2025-05-19,True,2025-06-16,10,26,260,8,8,86.5,4,2025-10-02
+S0128,50,Female,India,Mobile,C002,Course 2 - Data Science,2025-04-22,True,2025-06-12,5,21,105,7,4,72.3,3,2025-10-05
+S0249,18,Male,Brazil,Mobile,C022,Course 22 - Reinforcement,2025-05-31,True,2025-06-01,9,53,477,7,5,73.5,3,2025-09-30
+S0108,32,Female,Brazil,Mobile,C020,Course 20 - Classification,2025-02-17,True,2025-02-20,7,10,70,6,2,81.6,4,2025-10-19
+S0321,48,Male,Brazil,Desktop,C022,Course 22 - Reinforcement,2025-07-18,False,,8,34,272,5,3,,3,2025-09-03
+S0444,19,Male,Germany,Desktop,C030,Course 30 - Hadoop,2026-04-30,False,,6,39,234,10,6,,3,2025-10-08
+S0150,57,Female,Australia,Mobile,C017,Course 17 - Big Data,2024-10-09,True,2024-10-27,7,30,210,6,6,91.6,3,2025-11-25
+S0279,64,Female,Philippines,Mobile,C027,Course 27 - MLOps,2026-09-07,False,,2,52,104,3,2,,1,2025-10-07
+S0202,47,Female,Brazil,Mobile,C016,Course 16 - R Programming,2025-04-06,True,2025-04-29,11,35,385,7,7,88.4,4,2025-07-05
+S0179,35,Other,South Africa,Mobile,C004,Course 4 - Statistics,2025-03-27,True,2025-04-18,6,14,84,3,3,71.6,4,2025-10-11
+S0409,39,Female,Australia,Mobile,C040,Course 40 - Cybersecurity,2024-09-13,True,2024-10-22,6,58,348,3,3,85.3,4,2025-10-09
+S0091,41,Male,Brazil,Mobile,C016,Course 16 - R Programming,2025-01-07,True,2025-04-04,6,49,294,7,3,52.7,4,2025-11-19
+S0093,60,Female,Canada,Tablet,C018,Course 18 - Time Series,2025-07-25,True,2025-10-08,12,22,264,10,9,97.8,4,2025-10-05
